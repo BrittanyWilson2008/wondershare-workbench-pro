@@ -62,3 +62,4 @@ Set your default output folder and default save behavior on day one, before you 
 Wondershare Workbench Pro is a trademark of Wondershare Technology. Features and interface details described here reflect the version the interviewee uses and may differ across releases.
 
 <!-- m:fc94bc7825 -->
+
